@@ -153,7 +153,7 @@ For issues, questions, or contributions, please visit the [GitHub repository](ht
 
 - [Baileys GitHub](https://github.com/WhiskeySockets/Baileys)
 - [Node-Schedule Documentation](https://github.com/node-schedule/node-schedule)
-- [Clist API Documentation](https://clist.by/api/v2/doc/)
+
 
 ---
 
